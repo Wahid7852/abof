@@ -1,0 +1,8 @@
+*.docx
+*.pdf
+*.csv
+datasets/
+output/
+__pycache__/
+*.pyc
+.DS_Store
