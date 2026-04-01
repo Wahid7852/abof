@@ -1,8 +1,12 @@
-*.docx
-*.pdf
-*.csv
+# Data
 datasets/
 output/
 __pycache__/
 *.pyc
-.DS_Store
+
+# Docs
+*.docx
+*.pdf
+# *.md
+# !README.md
+# !CODE_EXPLANATION.md
